@@ -2,7 +2,7 @@
 Showcase of website I created for a business
 
 🌐 Live Website:
-lotusongles.ca
+https://lotusongles.ca
 
 ## Features
 - Responsive design
